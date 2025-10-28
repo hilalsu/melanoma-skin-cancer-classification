@@ -1,0 +1,64 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Data files (büyük dosyalar)
+*.zip
+*.tar.gz
+*.pkl
+*.h5
+*.png
+*.jpg
+*.jpeg
+
+# Model files
+best_model.h5
+melanoma_model.pkl
+fast_melanoma_model.pkl
+
+# Output files
+confusion_matrix*.png
+roc_curve*.png
+prediction_result.json
+prediction_visualization*.png
+training_history.png
+
+# Data directories
+data/
+dataset/
+
+# Logs
+*.log
