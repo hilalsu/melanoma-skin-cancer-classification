@@ -2,14 +2,14 @@
 
 Bu proje, Kaggle'dan indirilen "Melanoma Skin Cancer Dataset of 10000 Images" veri setini kullanarak deri kanseri (melanoma) tespiti için bir makine öğrenmesi modeli oluşturur.
 
-## 🎯 Proje Özeti
+## Proje Özeti
 
 - **Veri Seti**: 10,000+ deri kanseri görüntüsü
 - **Model**: SVM tabanlı binary classification
 - **Performans**: %90 accuracy, 0.957 ROC-AUC
 - **Hız**: Optimize edilmiş hızlı eğitim
 
-## 📁 Proje Yapısı
+## Proje Yapısı
 
 ```
 sagik-asistani/
@@ -31,7 +31,7 @@ sagik-asistani/
 │   └── test/
 │       ├── melanoma/
 │       └── benign/
-├── fast_melanoma_classifier.py ⭐ (Ana script)
+├── fast_melanoma_classifier.py (Ana script)
 ├── melanoma_classifier_sklearn.py
 ├── melanoma_classifier.py
 ├── predict_single_image.py
@@ -39,7 +39,7 @@ sagik-asistani/
 └── README.md
 ```
 
-## 🚀 Hızlı Başlangıç
+## Hızlı Başlangıç
 
 ### 1. Kurulum
 
@@ -82,7 +82,7 @@ Classification Report:
 ROC-AUC Score: 0.9570
 ```
 
-## 📊 Model Performansı
+## Model Performansı
 
 ### Test Sonuçları
 - **Accuracy**: %90
@@ -118,7 +118,7 @@ ROC-AUC Score: 0.9570
 - **Eğitim Süresi**: ~10-15 dakika
 - **Veri**: Tüm veri seti
 
-## 📈 Çıktı Dosyaları
+## Çıktı Dosyaları
 
 Model eğitimi sonrası oluşturulan dosyalar:
 
@@ -132,7 +132,7 @@ Model eğitimi sonrası oluşturulan dosyalar:
 - `confusion_matrix.png`: Karışıklık matrisi
 - `roc_curve.png`: ROC eğrisi
 
-## 🔮 Tek Görüntü Tahmini
+## Tek Görüntü Tahmini
 
 ```python
 from fast_melanoma_classifier import FastMelanomaClassifier
@@ -156,7 +156,7 @@ print(result)
 }
 ```
 
-## 📋 Gereksinimler
+## Gereksinimler
 
 - Python 3.7+
 - NumPy >= 1.21.0
@@ -167,7 +167,7 @@ print(result)
 - Pillow >= 8.3.0
 - OpenCV >= 4.5.0
 
-## ⚡ Performans Optimizasyonları
+## Performans Optimizasyonları
 
 ### Hızlı Versiyon Avantajları
 - **Küçük görüntü boyutu**: 64x64 (vs 224x224)
@@ -180,13 +180,13 @@ print(result)
 - **Tam Versiyon**: ~10-15 dakika
 - **TensorFlow Versiyon**: ~30+ dakika (GPU gerekli)
 
-## 🎯 Kullanım Senaryoları
+## Kullanım Senaryoları
 
 1. **Hızlı Prototip**: `fast_melanoma_classifier.py`
 2. **Tam Performans**: `melanoma_classifier_sklearn.py`
 3. **Tek Görüntü**: `predict_single_image.py`
 
-## 📝 Notlar
+## Notlar
 
 - Model %90 accuracy ile güvenilir sonuçlar verir
 - ROC-AUC 0.957 ile mükemmel sınıflandırma performansı
